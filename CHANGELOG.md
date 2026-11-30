@@ -10,6 +10,8 @@ as they land.
 
 ## [Unreleased]
 
+## [v0.1.1] - 2026-11-30
+
 ### Changed
 
 - The gem's description names it as Anvil's official Ruby client. RubyGems shows
