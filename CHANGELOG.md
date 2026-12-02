@@ -10,6 +10,8 @@ as they land.
 
 ## [Unreleased]
 
+- Sync the generated API types with the production API.
+
 ## [v0.1.1] - 2026-11-30
 
 ### Changed
