@@ -8,7 +8,7 @@
     "check:generated": "node generate-types.mjs && git diff --exit-code --stat -- ../lib/anvil/types/generated"
   },
   "dependencies": {
-    "@anvilco/types": "1.1.0",
+    "@anvilco/types": "1.2.0",
     "graphql": "^17.0.2"
   }
 }
