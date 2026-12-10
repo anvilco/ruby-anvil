@@ -104,6 +104,15 @@ copied from node-anvil's `src/graphql/`, variable names and default response
 fields included, so the same call returns the same fields in either client. Keep
 them in step.
 
+Because they are hand-written, CI also runs `rake graphql:check`, which
+validates every operation the client sends against the schema in the pinned
+`@anvilco/types`. `dev/dump_operations.rb` reads the operations off
+`Anvil::GraphQL::Queries` and `::Mutations` and prints them as JSON, so what is
+checked is exactly what the client sends and a new operation is covered the
+moment it is added. The schema it checks against is the documented one, so a
+field the API serves but does not document fails the check: that is the point,
+since an undocumented field can be removed without a breaking-change note.
+
 ## Versioning
 
 [Semantic versioning](https://semver.org). The version lives in one place,

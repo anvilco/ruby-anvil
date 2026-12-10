@@ -10,6 +10,14 @@ as they land.
 
 ## [Unreleased]
 
+### Fixed
+
+- Dropped an undocumented `id` from two default response queries:
+  `get_etch_packet` selected `documentGroup.id` and `forge_submit` selected
+  `weldData.id`, neither of which the API documents. Every default response
+  query now matches the other Anvil clients field for field. Pass your own
+  `response_query` if you need something else.
+
 ## [v0.2.0] - 2026-12-08
 
 - Sync the generated API types with the production API.

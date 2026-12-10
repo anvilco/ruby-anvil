@@ -4,6 +4,7 @@
   "description": "Development scripts for ruby-anvil. Not published.",
   "type": "module",
   "scripts": {
+    "check:graphql": "node check-graphql.mjs",
     "generate": "node generate-types.mjs",
     "check:generated": "node generate-types.mjs && git diff --exit-code --stat -- ../lib/anvil/types/generated"
   },

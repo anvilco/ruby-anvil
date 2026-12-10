@@ -71,7 +71,6 @@ module Anvil
           createdAt
           updatedAt
           documentGroup {
-            id
             eid
             status
             files
@@ -107,7 +106,6 @@ module Anvil
             routingOrder
           }
           weldData {
-            id
             eid
             isTest
             isComplete
