@@ -24,4 +24,11 @@ namespace :types do
   end
 end
 
+namespace :graphql do
+  desc "Fail if any GraphQL operation the client sends does not match the pinned @anvilco/types schema"
+  task :check do
+    sh "npm run check:graphql --prefix dev"
+  end
+end
+
 task default: %i[rubocop spec]

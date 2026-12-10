@@ -70,7 +70,7 @@ jobs:
 
 
   check-generated:
-    name: Check the generated types against the specs
+    name: Check the client against the API specs
     runs-on: ubuntu-latest
 
     steps:
@@ -83,6 +83,12 @@ jobs:
           cache: npm
           cache-dependency-path: dev/package-lock.json
 
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+          bundler-cache: true
+
       - run: npm ci
         working-directory: dev
 
@@ -91,4 +97,8 @@ jobs:
       # cannot merge
       - name: Check the generated types are up to date
         run: npm run check:generated
+        working-directory: dev
+
+      - name: Validate the GraphQL operations
+        run: npm run check:graphql
         working-directory: dev
