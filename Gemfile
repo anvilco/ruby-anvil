@@ -10,5 +10,5 @@ group :development, :test do
   gem "rspec", "~> 3.13"
   gem "rubocop", "~> 1.81"
   gem "simplecov", "~> 0.22", require: false
-  gem "webmock", "~> 4.1"
+  gem "webmock", "~> 5.1"
 end
